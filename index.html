@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rota — Spin the wheel. Chores, decided.</title>
+<meta name="description" content="Rota tracks who did what and spins a real prize wheel to assign chores fairly - every week, every time.">
+<style>
+  :root { --ink:#1C2B22; --muted:#62705F; --bg:#EDF3E8; --card:#FBFDF7; --accent:#FF6F59; --accent-dark:#D8523F; --fold:#E3EEDC; --hair:#DCE6D6; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:880px; margin:0 auto; padding:0 24px; }
+  header { text-align:center; padding:96px 24px 48px; }
+  .mark { width:110px; margin:0 auto 28px; }
+  h1 { font-family:Georgia,"Times New Roman",serif; font-size:44px; letter-spacing:-0.01em; font-weight:700; }
+  .sub { font-size:19px; color:var(--muted); margin-top:16px; max-width:520px; margin-left:auto; margin-right:auto; }
+  .features { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px; padding:56px 0 64px; }
+  .card { background:var(--card); border:1px solid var(--hair); border-radius:18px; padding:24px; }
+  .card h3 { font-size:17px; margin-bottom:6px; }
+  .card p { font-size:15px; color:var(--muted); }
+  .dot { width:34px;height:34px;border-radius:9px;background:var(--fold);margin-bottom:14px; }
+  .price { text-align:center; padding:0 0 88px; }
+  .pill { display:inline-block; background:var(--accent); color:#fff; font-weight:600; padding:11px 20px; border-radius:999px; font-size:15px; }
+  .price p { color:var(--muted); margin-top:14px; font-size:14px; max-width:520px; margin-left:auto; margin-right:auto; }
+  footer { border-top:1px solid var(--hair); padding:32px 0 64px; text-align:center; color:var(--muted); font-size:14px; }
+  footer a { color:var(--accent-dark); text-decoration:none; margin:0 10px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="mark"><svg viewBox="0 0 200 160" xmlns="http://www.w3.org/2000/svg"><circle cx="100" cy="90" r="55" fill="none" stroke="var(--ink)" stroke-width="4"/><path d="M100 35 A55 55 0 0 1 148 62 L100 90 Z" fill="var(--accent)"/><path d="M148 62 A55 55 0 0 1 148 118 L100 90 Z" fill="var(--fold)"/><path d="M148 118 A55 55 0 0 1 100 145 L100 90 Z" fill="var(--accent)" opacity="0.7"/><path d="M100 145 A55 55 0 0 1 52 118 L100 90 Z" fill="var(--fold)" opacity="0.7"/><path d="M52 118 A55 55 0 0 1 52 62 L100 90 Z" fill="var(--accent)" opacity="0.5"/><path d="M52 62 A55 55 0 0 1 100 35 L100 90 Z" fill="var(--fold)" opacity="0.5"/><path d="M100 20 L112 40 L88 40 Z" fill="var(--ink)"/></svg></div>
+  <h1>Spin the wheel. Chores, decided.</h1>
+  <p class="sub">Rota tracks who did what and spins a real prize wheel to assign chores fairly - every week, every time.</p>
+</header>
+<div class="wrap">
+  <section class="features">
+    <div class="card"><div class="dot"></div><h3>A real fairness algorithm</h3><p>Tracks full assignment history - who's gone longest without a chore wins, ties broken by lowest total workload.</p></div>
+    <div class="card"><div class="dot"></div><h3>An actual spinning wheel</h3><p>Watch it spin and land on each chore's assigned person, with a haptic tick on landing.</p></div>
+    <div class="card"><div class="dot"></div><h3>Streaks and history</h3><p>Every past period, checkmarks, and a streak badge per person.</p></div>
+  </section>
+  <section class="price">
+    <span class="pill">Rota Pro &middot; $1.99/month</span>
+    <p>Unlimited wheels &middot; Unlimited members and chores per wheel.</p>
+  </section>
+</div>
+<footer>
+  <div>Rota · fair chore rotation with a real spin of the wheel</div>
+  <div style="margin-top:10px"><a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></div>
+</footer>
+</body>
+</html>
