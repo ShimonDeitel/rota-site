@@ -192,19 +192,22 @@ struct WheelSliceView: View {
                 WheelSlice(startAngle: startAngle, endAngle: endAngle).fill(color)
                 WheelSlice(startAngle: startAngle, endAngle: endAngle)
                     .stroke(RotaColor.panel, lineWidth: 3)
-                Text(label)
-                    .font(RotaFont.tag(12))
-                    .foregroundStyle(.white)
-                    .lineLimit(1)
-                    .minimumScaleFactor(0.5)
-                    .frame(width: radius * 0.6)
-                    .rotationEffect(midAngle + .degrees(90))
-                    .offset(
-                        x: cos(midAngle.radians) * radius * 0.58,
-                        y: sin(midAngle.radians) * radius * 0.58
-                    )
+                labelView(radius: radius)
             }
             .frame(width: proxy.size.width, height: proxy.size.height)
         }
+    }
+
+    private func labelView(radius: CGFloat) -> some View {
+        let offsetX: CGFloat = cos(midAngle.radians) * radius * 0.58
+        let offsetY: CGFloat = sin(midAngle.radians) * radius * 0.58
+        return Text(label)
+            .font(RotaFont.tag(12))
+            .foregroundStyle(.white)
+            .lineLimit(1)
+            .minimumScaleFactor(0.5)
+            .frame(width: radius * 0.6)
+            .rotationEffect(midAngle + .degrees(90))
+            .offset(x: offsetX, y: offsetY)
     }
 }
