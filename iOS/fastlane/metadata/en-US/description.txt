@@ -1,0 +1,15 @@
+Rota ends chore fights with a fairness algorithm and a spin of the wheel.
+
+Create a wheel with your household's members and chores. Each week (or day), Rota ranks who's gone longest without a chore, breaks ties by lowest total workload, and avoids repeating the same person on the same chore when it can — then reveals the result with a real animated prize wheel that spins and lands on each chore's assigned person.
+
+WHAT ROTA DOES
+- A genuine fairness algorithm — not random, tracks full assignment history
+- An actual spinning wheel reveal with haptic feedback on every landing
+- History of every past period with checkmarks and per-person streaks
+- Works for chores, but also whose-turn-is-it for anything: dishes, trash, feeding the dog
+
+ROTA PRO ($1.99/month)
+- Unlimited wheels — one per household, room, or team
+- Unlimited members and chores per wheel
+
+Rota runs entirely on your device. No account, no server, no ads, no tracking.

@@ -1,0 +1,492 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		069A417273111159E8C4F735 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 012E305E8324120D20F557CC /* HistoryView.swift */; };
+		152791FDAD105DFB403CE939 /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2ABC78DE1BF9789208C88DE /* Design.swift */; };
+		20F5B64F63F88DB4649C3020 /* RotaLogicTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5928E9312B6B12E1D6DAD18 /* RotaLogicTests.swift */; };
+		21EAB8A09BE070DA4EC0485C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 1891D120A4F2839F5E6778DB /* PrivacyInfo.xcprivacy */; };
+		25AC68FE5744211179DA83C1 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D8FCA22839D5841DD4D5DAF /* SettingsView.swift */; };
+		3AA119AF055261E51DE603FF /* RotationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AD940E2AE7DA3C6BF84A412 /* RotationEngine.swift */; };
+		40EA7F26CD4B54B948D518D9 /* RotaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3680C4B09B0B030E818C9EE5 /* RotaApp.swift */; };
+		47E06F2BAC3B965E7B9DFACF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3360356CE449825D212B6368 /* Assets.xcassets */; };
+		65BE6426236772C08708F142 /* Rota.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 98EDFFFA3DEF06B4CE76FD3F /* Rota.storekit */; };
+		77F12EDAD9E7E6FE70D1F04F /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEDA1480E25D2D40E2A343FF /* RootView.swift */; };
+		7F550804077E8B39C84E93D9 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F725A993DCBA8D847C3C570 /* Store.swift */; };
+		B44F4B1B3CCDE05E772887FC /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8B166587244043AFECDB793 /* HomeView.swift */; };
+		B8966F3BE13E51ABC5BD1626 /* SpinView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6C4E938895A977902EF27C4 /* SpinView.swift */; };
+		C73DDC17FAEC68A13B358619 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE52B49B57E236A9546B86AF /* Models.swift */; };
+		E0664005570756D5E36E92D3 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCF283F43B576073464C24F /* PaywallView.swift */; };
+		E773C0488684D23FDAE79CF4 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BD3C60A1C2E0D657A2735D3 /* Components.swift */; };
+		F9DADB4953BDBA5CCC64E0AE /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 751F9E134804F572C4BE5646 /* AppModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B91F4D2C0985564D6D2BB5FA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BE9780B57FFF7410EAD3B21E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CF39B2D4A7CF5C45C6A15FC1;
+			remoteInfo = Rota;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		012E305E8324120D20F557CC /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		0D8FCA22839D5841DD4D5DAF /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		1891D120A4F2839F5E6778DB /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		1BD3C60A1C2E0D657A2735D3 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		1F847E3011A8603DE1152DB8 /* Rota.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Rota.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3360356CE449825D212B6368 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3680C4B09B0B030E818C9EE5 /* RotaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RotaApp.swift; sourceTree = "<group>"; };
+		4F725A993DCBA8D847C3C570 /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		5AD940E2AE7DA3C6BF84A412 /* RotationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RotationEngine.swift; sourceTree = "<group>"; };
+		751F9E134804F572C4BE5646 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		98EDFFFA3DEF06B4CE76FD3F /* Rota.storekit */ = {isa = PBXFileReference; path = Rota.storekit; sourceTree = "<group>"; };
+		A2ABC78DE1BF9789208C88DE /* Design.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
+		B13DAA25089133FAFF9AA942 /* RotaTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = RotaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BCCF283F43B576073464C24F /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		BE52B49B57E236A9546B86AF /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		BEDA1480E25D2D40E2A343FF /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		C6C4E938895A977902EF27C4 /* SpinView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpinView.swift; sourceTree = "<group>"; };
+		D63203A18ABD36D0CB937628 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E5928E9312B6B12E1D6DAD18 /* RotaLogicTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RotaLogicTests.swift; sourceTree = "<group>"; };
+		E6AC6D5903398389354215FB /* Rota.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Rota.entitlements; sourceTree = "<group>"; };
+		F8B166587244043AFECDB793 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2DB3EF875765FD70BF1AB058 /* RotaTests */ = {
+			isa = PBXGroup;
+			children = (
+				E5928E9312B6B12E1D6DAD18 /* RotaLogicTests.swift */,
+			);
+			path = RotaTests;
+			sourceTree = "<group>";
+		};
+		508637B012B9357F85B3AD93 = {
+			isa = PBXGroup;
+			children = (
+				A1DEDBE48E69E94CA0601253 /* Rota */,
+				2DB3EF875765FD70BF1AB058 /* RotaTests */,
+				98EDFFFA3DEF06B4CE76FD3F /* Rota.storekit */,
+				CD0D308AD079811D9188260F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A1DEDBE48E69E94CA0601253 /* Rota */ = {
+			isa = PBXGroup;
+			children = (
+				751F9E134804F572C4BE5646 /* AppModel.swift */,
+				3360356CE449825D212B6368 /* Assets.xcassets */,
+				1BD3C60A1C2E0D657A2735D3 /* Components.swift */,
+				A2ABC78DE1BF9789208C88DE /* Design.swift */,
+				012E305E8324120D20F557CC /* HistoryView.swift */,
+				F8B166587244043AFECDB793 /* HomeView.swift */,
+				D63203A18ABD36D0CB937628 /* Info.plist */,
+				BE52B49B57E236A9546B86AF /* Models.swift */,
+				BCCF283F43B576073464C24F /* PaywallView.swift */,
+				1891D120A4F2839F5E6778DB /* PrivacyInfo.xcprivacy */,
+				BEDA1480E25D2D40E2A343FF /* RootView.swift */,
+				E6AC6D5903398389354215FB /* Rota.entitlements */,
+				3680C4B09B0B030E818C9EE5 /* RotaApp.swift */,
+				5AD940E2AE7DA3C6BF84A412 /* RotationEngine.swift */,
+				0D8FCA22839D5841DD4D5DAF /* SettingsView.swift */,
+				C6C4E938895A977902EF27C4 /* SpinView.swift */,
+				4F725A993DCBA8D847C3C570 /* Store.swift */,
+			);
+			path = Rota;
+			sourceTree = "<group>";
+		};
+		CD0D308AD079811D9188260F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1F847E3011A8603DE1152DB8 /* Rota.app */,
+				B13DAA25089133FAFF9AA942 /* RotaTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7F1C31C9688FE01AD0234E93 /* RotaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA1FCA6BABBDA07FF2F6FD1A /* Build configuration list for PBXNativeTarget "RotaTests" */;
+			buildPhases = (
+				39261515C6CEA523623BF404 /* Sources */,
+				EFC89FD51F81C7AE34DDE255 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A247E9AF9330543FE6389266 /* PBXTargetDependency */,
+			);
+			name = RotaTests;
+			packageProductDependencies = (
+			);
+			productName = RotaTests;
+			productReference = B13DAA25089133FAFF9AA942 /* RotaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		CF39B2D4A7CF5C45C6A15FC1 /* Rota */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 232D565EAB6DE02401481EE1 /* Build configuration list for PBXNativeTarget "Rota" */;
+			buildPhases = (
+				865A35BC606E26B11FE090B6 /* Sources */,
+				78F4FF4D770A0C3EF14A1CC5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Rota;
+			packageProductDependencies = (
+			);
+			productName = Rota;
+			productReference = 1F847E3011A8603DE1152DB8 /* Rota.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BE9780B57FFF7410EAD3B21E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					7F1C31C9688FE01AD0234E93 = {
+						DevelopmentTeam = W7Q885Q59C;
+						ProvisioningStyle = Automatic;
+					};
+					CF39B2D4A7CF5C45C6A15FC1 = {
+						DevelopmentTeam = W7Q885Q59C;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 5FE4965C24244D85D04FAC9E /* Build configuration list for PBXProject "Rota" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 508637B012B9357F85B3AD93;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CD0D308AD079811D9188260F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CF39B2D4A7CF5C45C6A15FC1 /* Rota */,
+				7F1C31C9688FE01AD0234E93 /* RotaTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		78F4FF4D770A0C3EF14A1CC5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				47E06F2BAC3B965E7B9DFACF /* Assets.xcassets in Resources */,
+				21EAB8A09BE070DA4EC0485C /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EFC89FD51F81C7AE34DDE255 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				65BE6426236772C08708F142 /* Rota.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		39261515C6CEA523623BF404 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20F5B64F63F88DB4649C3020 /* RotaLogicTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		865A35BC606E26B11FE090B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F9DADB4953BDBA5CCC64E0AE /* AppModel.swift in Sources */,
+				E773C0488684D23FDAE79CF4 /* Components.swift in Sources */,
+				152791FDAD105DFB403CE939 /* Design.swift in Sources */,
+				069A417273111159E8C4F735 /* HistoryView.swift in Sources */,
+				B44F4B1B3CCDE05E772887FC /* HomeView.swift in Sources */,
+				C73DDC17FAEC68A13B358619 /* Models.swift in Sources */,
+				E0664005570756D5E36E92D3 /* PaywallView.swift in Sources */,
+				77F12EDAD9E7E6FE70D1F04F /* RootView.swift in Sources */,
+				40EA7F26CD4B54B948D518D9 /* RotaApp.swift in Sources */,
+				3AA119AF055261E51DE603FF /* RotationEngine.swift in Sources */,
+				25AC68FE5744211179DA83C1 /* SettingsView.swift in Sources */,
+				B8966F3BE13E51ABC5BD1626 /* SpinView.swift in Sources */,
+				7F550804077E8B39C84E93D9 /* Store.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A247E9AF9330543FE6389266 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CF39B2D4A7CF5C45C6A15FC1 /* Rota */;
+			targetProxy = B91F4D2C0985564D6D2BB5FA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		218D0AF9E795297664A12AC1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.rota.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Rota.app/Rota";
+			};
+			name = Release;
+		};
+		81221210575B0FE44943DBB4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = W7Q885Q59C;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		832EC732280BC3123E6685D1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Rota/Rota.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Rota/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.rota;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B391CF85C1543E38B405779B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Rota/Rota.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Rota/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.rota;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		D21FF5FBA6B3080ECE1A517D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.rota.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Rota.app/Rota";
+			};
+			name = Debug;
+		};
+		F9E9ADAD1786739DFE3D93B5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = W7Q885Q59C;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		232D565EAB6DE02401481EE1 /* Build configuration list for PBXNativeTarget "Rota" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				832EC732280BC3123E6685D1 /* Debug */,
+				B391CF85C1543E38B405779B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5FE4965C24244D85D04FAC9E /* Build configuration list for PBXProject "Rota" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F9E9ADAD1786739DFE3D93B5 /* Debug */,
+				81221210575B0FE44943DBB4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AA1FCA6BABBDA07FF2F6FD1A /* Build configuration list for PBXNativeTarget "RotaTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D21FF5FBA6B3080ECE1A517D /* Debug */,
+				218D0AF9E795297664A12AC1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BE9780B57FFF7410EAD3B21E /* Project object */;
+}
